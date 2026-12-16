@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <EditText
+        android:id="@+id/etGuestName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Имя гостя (например: Ерлан А.)"
+        android:inputType="textPersonName" />
+
+    <EditText
+        android:id="@+id/etGuestPhone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:hint="Телефон (+7 701 ...)"
+        android:inputType="phone" />
+
+    <EditText
+        android:id="@+id/etDates"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:hint="Даты (например: 17.12 - 19.12)"
+        android:inputType="text" />
+
+    <EditText
+        android:id="@+id/etNights"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:hint="Количество ночей (например: 2)"
+        android:inputType="number"
+        android:text="2" />
+
+    <EditText
+        android:id="@+id/etNote"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:hint="Заметка (необязательно)"
+        android:inputType="text" />
+</LinearLayout>

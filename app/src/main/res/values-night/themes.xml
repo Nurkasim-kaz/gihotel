@@ -1,0 +1,10 @@
+<resources>
+    <style name="Theme.Hotel" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/citrus_forest</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/citrus_lime</item>
+        <item name="colorSurface">@color/white</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>

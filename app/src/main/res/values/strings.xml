@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Citrus Hotel</string>
+    <string name="app_subtitle">Регистрация гостей и бронь номеров</string>
+    <string name="stat_free">Свободно</string>
+    <string name="stat_booked">В броне</string>
+    <string name="stat_occupied">Гости</string>
+    <string name="filter_all">Все</string>
+    <string name="filter_free">Свободные</string>
+    <string name="filter_booked">Бронь</string>
+    <string name="filter_occupied">Гости</string>
+    <string name="action_book">В бронь</string>
+    <string name="action_checkin">Заселить</string>
+    <string name="action_cancel_booking">Снять бронь</string>
+    <string name="action_checkout">Выселить</string>
+    <string name="empty_list">По этому фильтру номеров нет</string>
+</resources>
