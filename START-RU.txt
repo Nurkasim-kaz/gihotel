@@ -1,0 +1,41 @@
+Лабораторная работа №8  •  Citrus Hotel 1.2.1 (SQLite)
+
+=== ЧТО ГДЕ ЛЕЖИТ ===
+1. D:\CitrusHotel-Lab8\Lab8-CitrusHotel-KZ.docx — Отчёт Word на казахском (впиши ФИО и группу на 1-й странице!)
+2. D:\CitrusHotel-Lab8\Lab8-CitrusHotel-KZ.pdf  — Готовый PDF-отчёт со всеми скриншотами приложения и GitHub
+3. D:\CitrusHotel-Lab8-Submit.zip               — Полный архив для сдачи (без ключей и секретов!)
+4. D:\CitrusHotel-Lab8\Release\CitrusHotel-1.2.1.apk — Подписанный релизный APK (1,56 МБ, устанавливается на Android)
+5. D:\CitrusHotel-Lab8\Release\CitrusHotel-1.2.1.aab — Подписанный Android App Bundle для Google Play
+6. C:\Users\HP\AndroidStudioProjects\Hotel      — Исходный проект (открыт в Android Studio)
+
+=== ПУБЛИЧНЫЕ ССЫЛКИ GITHUB (Nurkasim-kaz) ===
+- Репозиторий:       https://github.com/Nurkasim-kaz/citrus-hotel-lab8
+- Релиз APK v1.2.1:  https://github.com/Nurkasim-kaz/citrus-hotel-lab8/releases/tag/v1.2.1
+- Зелёный CI запуск: https://github.com/Nurkasim-kaz/citrus-hotel-lab8/actions/runs/49901171777
+- Privacy Policy:    https://github.com/Nurkasim-kaz/citrus-hotel-lab8/blob/main/PRIVACY.md
+
+=== КАК ПОКАЗАТЬ ПРИЛОЖЕНИЕ ЗА 1 МИНУТУ ===
+1. Открой Citrus Hotel на эмуляторе/телефоне: сверху сразу видны счётчики «Свободно / В броне / Гости» и версия v1.2.1 · RELEASE.
+2. Пощёлкай фильтры: «Все» → «Свободные» → «Бронь» → «Гости» — сразу видно, какой номер свободен, кто в броне, а кто уже заселён.
+3. На свободном номере нажми «В бронь» или «Заселить», введи имя гостя и ночи — запись сразу сохранится в SQLite и обновит счётчики.
+4. Нажми «+ Номер» чтобы добавить новую комнату, или введи имя/номер в строку поиска.
+5. На забронированном номере покажи кнопку «Заселить» (переводит из Брони в Гости сейчас) и на заселённом «Выселить» (освобождает номер).
+
+=== ЧТО СКАЗАТЬ ПРЕПОДАВАТЕЛЮ (ПРОСТО И ПОНЯТНО) ===
+«Я сделал простое Android-приложение на Java + XML + SQLite для регистрации гостей отеля — Citrus Hotel.
+В коде всего 4 основных класса:
+- Room.java — поля одного номера (номер, категория, цена, статус FREE/BOOKED/OCCUPIED, гость, телефон, даты, ночи, заметка);
+- HotelLogic.java — чистая логика расчёта стоимости, форматирования тенге и фильтров (покрыта 7 unit-тестами);
+- HotelDbHelper.java — база SQLite (citrus_hotel.db) с миграцией v1 → v2, чтобы при обновлении 1.0.0 → 1.1.0 гости не пропали;
+- MainActivity.java — экран с зелёно-лаймовым оформлением, фильтрами, поиском и диалогами брони/заселения.
+
+По заданиям лаб. №8 я:
+- сделал 3 варианта сборки (debug, staging, release) с разными applicationId, базами и бейджами иконки;
+- включил R8 — размер APK уменьшился с 11,25 МБ до 1,56 МБ (на 86%);
+- подписал APK и AAB отдельным ключом RSA-3072 (ключ лежит вне проекта и не попадает в Git);
+- в учебной версии 1.2.0 воспроизвёл реальный краш ArrayIndexOutOfBoundsException на фильтре «Гости», расшифровал обфусцированный стектрейс (nc.onClick → HotelLogic.filterTitle:54) по mapping.txt, выпустил хотфикс 1.2.1 с регрессионным тестом (время восстановления — 246 сек);
+- выложил код, отчёт и релиз APK на GitHub (Nurkasim-kaz/citrus-hotel-lab8) и настроил зелёный GitHub Actions CI (lint + 7 unit-тестов + сборка debug APK).
+Google Play Console и Firebase требуют отдельных аккаунтов — конфиги для них (release.yml, play.py, store/, online Telemetry) подготовлены, что честно указано в отчёте».
+
+Ответы на все 6 контрольных вопросов есть в конце отчёта Lab8-CitrusHotel-KZ.docx.
+Никому не отправляй папку C:\Users\HP\.android\hotel-lab8\ (там приватный ключ подписи).
