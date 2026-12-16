@@ -1,0 +1,23 @@
+name: Unpack Android Studio Project
+on:
+  push:
+    paths:
+      - '.github/workflows/unpack-project.yml'
+permissions:
+  contents: write
+jobs:
+  unpack:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v6
+      - name: Extract Android Studio files to repo root
+        run: |
+          unzip -q -o CitrusHotel-source.zip -d /tmp/src
+          rm -rf /tmp/src/Hotel/.github
+          cp -r /tmp/src/Hotel/. .
+          chmod +x gradlew
+          git config user.name "Nurkasim-kaz"
+          git config user.email "nurkasim-kaz@users.noreply.github.com"
+          git add -A
+          git commit -m "Add full Android Studio project source files to repository root"
+          git push origin HEAD:main
