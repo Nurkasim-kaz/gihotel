@@ -1,4 +1,4 @@
-# Google Play / Store Listing — Citrus Hotel
+﻿# Google Play / Store Listing — Citrus Hotel
 
 ## App Title (max 30 chars)
 Citrus Hotel — Учёт номеров
@@ -19,4 +19,4 @@ Citrus Hotel — Учёт номеров
 - Category: Business / Productivity
 - Content Rating: Everyone (3+)
 - Permissions required: None
-- Privacy Policy URL: https://github.com/Nurkasim-kaz/citrus-hotel-lab8/blob/main/PRIVACY.md
+- Privacy Policy URL: https://github.com/Nurkasim-kaz/gihotel/blob/main/PRIVACY.md
