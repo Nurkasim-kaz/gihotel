@@ -1,4 +1,4 @@
-Лабораторная работа №8  •  Citrus Hotel 1.2.1 (SQLite)
+﻿Лабораторная работа №8  •  Citrus Hotel 1.2.1 (SQLite)
 
 === ЧТО ГДЕ ЛЕЖИТ ===
 1. D:\CitrusHotel-Lab8\Lab8-CitrusHotel-KZ.docx — Отчёт Word на казахском (впиши ФИО и группу на 1-й странице!)
@@ -9,10 +9,10 @@
 6. C:\Users\HP\AndroidStudioProjects\Hotel      — Исходный проект (открыт в Android Studio)
 
 === ПУБЛИЧНЫЕ ССЫЛКИ GITHUB (Nurkasim-kaz) ===
-- Репозиторий:       https://github.com/Nurkasim-kaz/citrus-hotel-lab8
-- Релиз APK v1.2.1:  https://github.com/Nurkasim-kaz/citrus-hotel-lab8/releases/tag/v1.2.1
-- Зелёный CI запуск: https://github.com/Nurkasim-kaz/citrus-hotel-lab8/actions/runs/49901171777
-- Privacy Policy:    https://github.com/Nurkasim-kaz/citrus-hotel-lab8/blob/main/PRIVACY.md
+- Репозиторий:       https://github.com/Nurkasim-kaz/gihotel
+- Релиз APK v1.2.1:  https://github.com/Nurkasim-kaz/gihotel/releases/tag/v1.2.1
+- Зелёный CI запуск: https://github.com/Nurkasim-kaz/gihotel/actions/runs/49901171777
+- Privacy Policy:    https://github.com/Nurkasim-kaz/gihotel/blob/main/PRIVACY.md
 
 === КАК ПОКАЗАТЬ ПРИЛОЖЕНИЕ ЗА 1 МИНУТУ ===
 1. Открой Citrus Hotel на эмуляторе/телефоне: сверху сразу видны счётчики «Свободно / В броне / Гости» и версия v1.2.1 · RELEASE.
@@ -34,7 +34,7 @@
 - включил R8 — размер APK уменьшился с 11,25 МБ до 1,56 МБ (на 86%);
 - подписал APK и AAB отдельным ключом RSA-3072 (ключ лежит вне проекта и не попадает в Git);
 - в учебной версии 1.2.0 воспроизвёл реальный краш ArrayIndexOutOfBoundsException на фильтре «Гости», расшифровал обфусцированный стектрейс (nc.onClick → HotelLogic.filterTitle:54) по mapping.txt, выпустил хотфикс 1.2.1 с регрессионным тестом (время восстановления — 246 сек);
-- выложил код, отчёт и релиз APK на GitHub (Nurkasim-kaz/citrus-hotel-lab8) и настроил зелёный GitHub Actions CI (lint + 7 unit-тестов + сборка debug APK).
+- выложил код, отчёт и релиз APK на GitHub (Nurkasim-kaz/gihotel) и настроил зелёный GitHub Actions CI (lint + 7 unit-тестов + сборка debug APK).
 Google Play Console и Firebase требуют отдельных аккаунтов — конфиги для них (release.yml, play.py, store/, online Telemetry) подготовлены, что честно указано в отчёте».
 
 Ответы на все 6 контрольных вопросов есть в конце отчёта Lab8-CitrusHotel-KZ.docx.
